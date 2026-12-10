@@ -65,4 +65,3 @@ at least this fast; "p95" is the tail - 19 of 20 quotes were faster, and with
 the default 5 repetitions per row it is simply the slowest observed quote.
 "Improvement bps" is 0 when only one bridge quotes a pair -
 the honest reading is "aggregation premium over the runner-up", not marketing.
-i3876 2026-12-10T03:15:19Z
